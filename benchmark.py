@@ -75,11 +75,17 @@ def case_matrix(case: Case) -> csr_matrix:
     raise ValueError(f"Unknown material family: {case.family}")
 
 
-def matrix_features(matrix: csr_matrix, n: int) -> dict[str, float]:
-    """Use actual interior x and y edges, with grid spacing removed by ratios."""
+def directional_couplings(matrix: csr_matrix, n: int) -> tuple[np.ndarray, np.ndarray]:
+    """Extract the magnitudes of the interior edges in both directions."""
     x_edge_mask = (np.arange(1, n * n) % n) != 0
     x = np.abs(matrix.diagonal(1)[x_edge_mask])
     y = np.abs(matrix.diagonal(n))
+    return x, y
+
+
+def matrix_features(matrix: csr_matrix, n: int) -> dict[str, float]:
+    """Use actual interior x and y edges, with grid spacing removed by ratios."""
+    x, y = directional_couplings(matrix, n)
     mean_x, mean_y = np.mean(x), np.mean(y)
     return {
         "log_mean_ratio_xy": float(np.log(mean_x / mean_y)),
