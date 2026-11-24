@@ -1,0 +1,7 @@
+split,policy,cases,successes,paired_successes_with_tree,median_tree_speedup_on_pairs,same_configuration_as_tree
+larger_grid,tree,7,7,7,1.0,7
+larger_grid,fixed,7,7,7,3.1287668303040954,0
+larger_grid,rule,7,5,5,0.9996430555869625,5
+unseen_material,tree,12,12,12,1.0,12
+unseen_material,fixed,12,12,12,4.413602355413253,0
+unseen_material,rule,12,12,12,1.0055692797392441,8
