@@ -1,0 +1,13 @@
+case_id,configuration,success,median_setup_and_solve_s,cycles,final_residual
+127_constant_anisotropy_x_8,gauss_seidel_x,True,1.0835729890000039,87,9.188468533130737e-09
+127_constant_anisotropy_x_8,gauss_seidel_xy,True,0.33504099899982975,36,7.86123013757211e-09
+127_constant_anisotropy_x_8,gauss_seidel_y,False,5.940917807000005,500,8.717514459676785e-05
+127_constant_anisotropy_x_8,jacobi_x,True,0.2726749779999409,163,9.387941131943638e-09
+127_constant_anisotropy_x_8,jacobi_xy,True,0.11971197499997288,102,9.480183366279074e-09
+127_constant_anisotropy_x_8,jacobi_y,False,0.8325143330002902,500,0.025593254256800865
+63_square_inclusion_x_25,gauss_seidel_x,True,0.5705474609999328,105,8.781548868816565e-09
+63_square_inclusion_x_25,gauss_seidel_xy,True,0.4282798009999169,87,8.558703360345311e-09
+63_square_inclusion_x_25,gauss_seidel_y,False,2.794852715000161,500,1.5157606946856715e-05
+63_square_inclusion_x_25,jacobi_x,True,0.11233962400001474,213,9.498268991878362e-09
+63_square_inclusion_x_25,jacobi_xy,True,0.10096798999984458,254,9.8951251573201e-09
+63_square_inclusion_x_25,jacobi_y,False,0.25072639500012883,500,0.021437511427761638

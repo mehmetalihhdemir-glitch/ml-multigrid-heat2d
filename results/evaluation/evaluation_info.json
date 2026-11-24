@@ -1,0 +1,26 @@
+{
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "scikit_learn": "1.8.0",
+  "thread_settings": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1"
+  },
+  "repeats": 3,
+  "order_seed": 42,
+  "tolerance": 1e-08,
+  "max_cycles": 500,
+  "fixed_configuration": "gauss_seidel_xy",
+  "rule_smoother": "jacobi",
+  "fixed_rule": "Maximize successful training cases, then minimize the median time",
+  "heuristic_rule": "Coarsen the axis with larger mean coupling, or both axes on a tie",
+  "tree_depth": 2,
+  "tree_leaves": 3,
+  "timed_stages": [
+    "policy selection",
+    "hierarchy setup",
+    "solve"
+  ]
+}

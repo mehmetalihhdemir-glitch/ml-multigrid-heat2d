@@ -1,0 +1,7 @@
+|--- log_mean_ratio_xy <= -1.386294
+|   |--- class: jacobi_y
+|--- log_mean_ratio_xy >  -1.386294
+|   |--- log_mean_ratio_xy <= 1.386294
+|   |   |--- class: jacobi_xy
+|   |--- log_mean_ratio_xy >  1.386294
+|   |   |--- class: jacobi_x
