@@ -1,0 +1,31 @@
+{
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "processor": "",
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "thread_settings": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1"
+  },
+  "repeats": 3,
+  "order_seed": 42,
+  "tolerance": 1e-08,
+  "max_cycles": 500,
+  "jacobi_weight": 0.6666666666666666,
+  "pre_sweeps": 1,
+  "post_sweeps": 1,
+  "rhs": "all ones",
+  "initial_guess": "all zeros",
+  "features": [
+    "n",
+    "log_mean_ratio_xy",
+    "cv_x",
+    "cv_y"
+  ],
+  "timed_stages": [
+    "hierarchy setup",
+    "solve"
+  ],
+  "label_rule": "Minimum median total time among configurations converged in all repeats"
+}
